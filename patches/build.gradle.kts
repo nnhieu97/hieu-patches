@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.hieu"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "Hieu Patches"
+        description = "Patches compatible with Morphe."
+        source = "https://github.com/nnhieu97/hieu-patches.git"
+        author = "Hieu"
         contact = "na"
-        website = "na"
+        website = "https://github.com/nnhieu97/hieu-patches"
         license = "GPLv3"
     }
 }
