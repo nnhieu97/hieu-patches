@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/nnhieu97/hieu-patches/compare/v1.1.0...v1.2.0) (2026-12-25)
+
+### ✨ New Features
+
+* add Google Photos 8.4.0 and Morphe MicroG 8.0 support ([dc7b162](https://github.com/nnhieu97/hieu-patches/commit/dc7b1625c8cfd7907355ab727dde79d51d388da3))
+
 ## [1.1.0](https://github.com/nnhieu97/hieu-patches/compare/v1.0.0...v1.1.0) (2026-12-07)
 
 ### ✨ New Features

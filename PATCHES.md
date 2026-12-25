@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
 ## Google Photos (com.google.android.apps.photos)
 
-**Supported versions:** `8.3.0.1035852144` `7.98.0.1001971222`
+**Supported versions:** `8.4.0.1038368332` `8.3.0.1035852144` `7.98.0.1001971222`
 
 | Patch | Details |
 |---|---|

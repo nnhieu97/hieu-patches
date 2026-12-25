@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "patches": [
     {
       "name": "AMOLED dark theme",
@@ -17,6 +17,18 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.3.0.1035852144",
               "versionCodes": {
@@ -69,6 +81,18 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.3.0.1035852144",
               "versionCodes": {
                 "ARM64_V8A": 52801725,
@@ -119,6 +143,18 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.3.0.1035852144",
               "versionCodes": {
@@ -190,6 +226,18 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.3.0.1035852144",
               "versionCodes": {
                 "ARM64_V8A": 52801725,
@@ -251,6 +299,18 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.3.0.1035852144",
               "versionCodes": {
                 "ARM64_V8A": 52801725,
@@ -301,6 +361,18 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.3.0.1035852144",
               "versionCodes": {
@@ -353,6 +425,18 @@
           "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.3.0.1035852144",
               "versionCodes": {
                 "ARM64_V8A": 52801725,
@@ -403,6 +487,18 @@
           "signatures": null,
           "formFactor": "MOBILE",
           "targets": [
+            {
+              "version": "8.4.0.1038368332",
+              "versionCodes": {
+                "ARM64_V8A": 52841751,
+                "ARMEABI_V7A": 52841733,
+                "X86": 52841733,
+                "X86_64": 52841733
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.3.0.1035852144",
               "versionCodes": {
