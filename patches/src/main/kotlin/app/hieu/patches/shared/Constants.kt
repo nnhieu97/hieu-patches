@@ -13,6 +13,15 @@ object Constants {
         appIconColor = 0x4285F4,
         targets = listOf(
             AppTarget(
+                version = "8.4.0.1038368332",
+                versionCodes = mapOf(
+                    SupportedAbi.ARM64_V8A to 52841751,
+                    SupportedAbi.ARMEABI_V7A to 52841733,
+                    SupportedAbi.X86 to 52841733,
+                    SupportedAbi.X86_64 to 52841733,
+                ),
+            ),
+            AppTarget(
                 version = "8.3.0.1035852144",
                 versionCodes = mapOf(
                     SupportedAbi.ARM64_V8A to 52801725,

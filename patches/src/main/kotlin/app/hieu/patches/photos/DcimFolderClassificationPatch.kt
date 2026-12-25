@@ -4,6 +4,7 @@ import app.hieu.patches.shared.Constants.COMPATIBILITY_GOOGLE_PHOTOS
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
 import com.android.tools.smali.dexlib2.AccessFlags
+import com.android.tools.smali.dexlib2.Opcode
 
 private const val EXTENSION_CLASS = "Lapp/hieu/extension/PhotosDcimFolderPatch;"
 
@@ -26,6 +27,12 @@ val googlePhotosDcimFolderClassificationPatch = bytecodePatch(
         )
 
         LegacyDcimCameraFolderFingerprint.methodOrNull?.let { method ->
+            // Do not overwrite an early return already injected by DcimBackupControlPatch.
+            val firstTwoOpcodes = method.implementation?.instructions?.take(2)?.map { it.opcode }
+            if (firstTwoOpcodes == listOf(Opcode.CONST_4, Opcode.RETURN)) {
+                return@let
+            }
+
             val pathRegister = if (AccessFlags.STATIC.isSet(method.accessFlags)) "p0" else "p1"
             method.addInstructions(
                 0,
