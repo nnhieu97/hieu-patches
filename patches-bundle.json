@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-07T10:15:59",
-  "description": "## [1.1.0](https://github.com/nnhieu97/hieu-patches/compare/v1.0.0...v1.1.0) (2026-12-07)\n\n### ✨ New Features\n\n* add full Google Photos 8.3.0 support ([3f731a9](https://github.com/nnhieu97/hieu-patches/commit/3f731a98a8464feaf99bff9288ab2d161d0727bd))",
-  "download_url": "https://github.com/nnhieu97/hieu-patches/releases/download/v1.1.0/patches-1.1.0.mpp",
+  "created_at": "2026-12-25T09:15:47",
+  "description": "## [1.2.0](https://github.com/nnhieu97/hieu-patches/compare/v1.1.0...v1.2.0) (2026-12-25)\n\n### ✨ New Features\n\n* add Google Photos 8.4.0 and Morphe MicroG 8.0 support ([dc7b162](https://github.com/nnhieu97/hieu-patches/commit/dc7b1625c8cfd7907355ab727dde79d51d388da3))",
+  "download_url": "https://github.com/nnhieu97/hieu-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }
